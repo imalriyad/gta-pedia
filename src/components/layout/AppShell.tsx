@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import { Navbar } from "../navigation/Navbar";
 import { Footer } from "./Footer";
 import { SearchModal } from "../search/SearchModal";
+import { AdNetworkScripts } from "@/components/ads/AdNetworkScripts";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
@@ -33,6 +34,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </main>
       <Footer />
       <SearchModal isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
+      <AdNetworkScripts />
     </div>
   );
 }
