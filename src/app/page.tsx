@@ -34,6 +34,7 @@ import { categoryMeta, CATEGORIES } from "@/lib/categories";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { VerificationTag } from "@/components/ui/VerificationTag";
 import { VehicleSilhouette, WeaponSilhouette } from "@/components/ui/Silhouettes";
+import { BannerAd } from "@/components/ads/BannerAd";
 
 export const metadata: Metadata = {
   title: { absolute: "GTA 6 Wiki & Encyclopedia | GTA6Pedia" },
@@ -713,6 +714,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <BannerAd />
 
       {/* ————————————————————— CLOSING ————————————————————— */}
       <section className="relative overflow-hidden">

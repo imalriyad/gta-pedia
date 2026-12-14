@@ -18,6 +18,7 @@ import {
   WeaponCard,
 } from "./EntityCards";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { BannerAd } from "@/components/ads/BannerAd";
 
 type Entity = any;
 
@@ -138,6 +139,8 @@ export function CategoryDirectoryView({
           </div>
         </div>
       </header>
+
+      <BannerAd />
 
       {/* Toolbar */}
       <div className="sticky top-[72px] z-30 border-b border-line bg-ink/95 backdrop-blur-xl">

@@ -12,6 +12,7 @@ import { Breadcrumbs } from "./Breadcrumbs";
 import { ArrowUpRight, ArrowLeft } from "lucide-react";
 import { formatDate } from "@/lib/utils";
 import { FallbackImage } from "@/components/ui/FallbackImage";
+import { BannerAd } from "@/components/ads/BannerAd";
 
 const EVIDENCE_NOTE: Record<string, string> = {
   official: "Stated or published by Rockstar Games.",
@@ -168,6 +169,8 @@ export function DetailPage({ entity }: { entity: BaseEntity }) {
           </div>
         </div>
       </header>
+
+      <BannerAd />
 
       <div className="container-x grid gap-12 py-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:py-14">
         <div className="min-w-0">
